@@ -1,1 +1,8 @@
-Welcome to the AnycastIP wiki!
+## Welcome to the Rage4 AnycastIP wiki!
+
+We have prepared a set of useful articles which can help you with setup and configuration.
+
+Before the setup, plan your network and check the list of available [locations](https://github.com/rage4/AnycastIP/wiki/AnycastIP-locations).
+
+If you are ready to setup please read the [Initial setup and configuration](https://github.com/rage4/AnycastIP/wiki/Initial-setup-and-configuration),
+once connected you might be interested in the [BGP traffic engineering](https://github.com/rage4/AnycastIP/wiki/BGP-traffic-engineering).
