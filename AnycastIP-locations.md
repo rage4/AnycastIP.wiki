@@ -1,4 +1,4 @@
-### AnycastIP locations availability
+## AnycastIP locations availability
 
 Customers can connect to any location listed below
 
