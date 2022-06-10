@@ -98,7 +98,7 @@ Returns the JSON array of node objects
 ```
 GET https://rage4.com/AnycastAPI/CreateNode/?network=<int, required>&zerotier=<string, required>&code=<string, required>
 ```
-Returns the JSON representation of the newly created node object
+Returns the JSON representation of the newly created node object. For the `code` parameter value please refer to the [List regions](https://github.com/rage4/AnycastIP/wiki/AnycastIP-API#regions) method.
 ```
 {
 	"addr_zt": "27ffffffff",
@@ -153,7 +153,7 @@ Returns the JSON array of address objects
 ```
 GET https://rage4.com/AnycastAPI/ListAddresses/?network=<int, required>&subnet=<int, required>
 ```
-Returns the JSON representation of the newly created address object
+Returns the JSON representation of the newly created address object. For the `subnet` parameter value please refer to the [List subnets](https://github.com/rage4/AnycastIP/wiki/AnycastIP-API#subnets) method.
 ```
 {
 	"addr": "192.0.2.1/32",
