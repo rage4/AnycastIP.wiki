@@ -6,11 +6,11 @@
 | --- | :---: | --- | --- |
 | Johannesburg, ZA | `jhb` | 172.31.255.181 | fd00:dead:c0de:cafe:172:31:255:181 | 
 
-### Asia
+### Asia and Oceania
 
 | Location | Code | IPv4 | IPv6 |
 | --- | :---: | --- | --- |
-| Mumbai, IN | TBD | TBD | TBD |
+| Mumbai, IN | `mum` | 172.31.255.149 | fd00:dead:c0de:cafe:172:31:255:149 |
 | Singapore, SG  | `sin` | 172.31.255.145 | fd00:dead:c0de:cafe:172:31:255:145 |
 | Sydney, AU | `syd` | 172.31.255.146 | fd00:dead:c0de:cafe:172:31:255:146 |
 | Tokyo, JP | `tok` | 172.31.255.148 | fd00:dead:c0de:cafe:172:31:255:148 |
@@ -23,8 +23,8 @@
 | Frankfurt, DE  | `fra` | 172.31.255.121 | fd00:dead:c0de:cafe:172:31:255:121 |
 | London, UK  | `lon` | 172.31.255.123 | fd00:dead:c0de:cafe:172:31:255:123 |
 | Paris, FR  | `par` | 172.31.255.125 | fd00:dead:c0de:cafe:172:31:255:125 |
-| Stockholm, SE | TBD | TBD | TBD |
-| Warsaw, PL | TBD | TBD | TBD |
+| Stockholm, SE | `sto` | 172.31.255.124 | fd00:dead:c0de:cafe:172:31:255:124 |
+| Warsaw, PL | `waw` | 172.31.255.122 | fd00:dead:c0de:cafe:172:31:255:122 |
 
 ### North America
 
