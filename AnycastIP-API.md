@@ -1,6 +1,4 @@
-# AnycastIP API
-
-**This API reference provides information on the specific endpoints available through the API, their parameters, and their response data format.**
+> This API reference provides information on the specific endpoints available through the API, their parameters, and their response data format.
 
 ## Authentication
 
