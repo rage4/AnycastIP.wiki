@@ -16,7 +16,7 @@ wget -O connect2anycast.sh https://raw.githubusercontent.com/rage4/AnycastIP/mai
 * Rage4 username (email address)
 * Rage4 API key
 * AnycastIP network AS number
-* AnycastIP region code (see below)
+* AnycastIP region code (see [Locations](https://github.com/rage4/AnycastIP/wiki/AnycastIP-locations))
 
 4. To connect, please execute the setup script with arguments from step #3
 
