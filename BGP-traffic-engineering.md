@@ -33,6 +33,7 @@ rt 198412:666 - blackhole
 198412:1408 - Tokyo, JP
 198412:1600 - South America
 198412:1601 - Sao Paulo, BR
+198412:1602 - Santiago, CL
 198412:1800 - Africa
 198412:1801 - Johannesburg, ZA
 ```
