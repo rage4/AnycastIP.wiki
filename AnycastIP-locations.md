@@ -43,5 +43,6 @@
 | Location | Code | IPv4 | IPv6 |
 | --- | :---: | --- | --- |
 | Sao Paulo, BR | `sao` | 172.31.255.161 | fd00:dead:c0de:cafe:172:31:255:161 |
+| Santiago, CL | `san` | 172.31.255.162 | fd00:dead:c0de:cafe:172:31:255:162 |
 
 
