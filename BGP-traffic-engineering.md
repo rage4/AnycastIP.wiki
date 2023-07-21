@@ -21,19 +21,22 @@ rt 198412:666 - blackhole
 198412:1007 - Seattle, WA, US
 198412:1008 - San Jose, CA, US
 198412:1009 - New York, NY, US
+
 198412:1200 - Europe
 198412:1201 - Frankfurt, DE
 198412:1203 - London, UK
 198412:1205 - Paris, FR
 198412:1206 - Amsterdam, NL
+
 198412:1400 - Asia and Pacific
 198412:1405 - Singapore, SG
 198412:1406 - Sydney, AU
-198412:1407 - Khabarovsk, RU
 198412:1408 - Tokyo, JP
+
 198412:1600 - South America
 198412:1601 - Sao Paulo, BR
 198412:1602 - Santiago, CL
+
 198412:1800 - Africa
 198412:1801 - Johannesburg, ZA
 ```
