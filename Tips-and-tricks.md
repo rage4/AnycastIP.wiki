@@ -141,7 +141,7 @@ filter out_filter {
 protocol bgp anycastip4
 {
   local as <AnycastIP AS number>;
-  source address <ZeroTier IPv4 address>/15;
+  source address <ZeroTier IPv4 address>;
   import all;
   export filter out_filter;
   graceful restart on;
@@ -153,7 +153,7 @@ protocol bgp anycastip4
 
 protocol static
 {
-    route <anycast IPv4 address>/32 via <ZeroTier IPv4 address>/15;
+    route <anycast IPv4 address>/32 via <ZeroTier IPv4 address>;
 }
 
 protocol direct {
@@ -186,7 +186,7 @@ filter out_filter {
 protocol bgp anycastip6
 {
   local as <AnycastIP AS number>;
-  source address <ZeroTier IPv6 address>/64;
+  source address <ZeroTier IPv6 address>;
   import all;
   export filter out_filter;
   graceful restart on;
@@ -197,7 +197,7 @@ protocol bgp anycastip6
 
 protocol static
 {
-    route <anycast IPv6 address>/128 via <ZeroTier IPv6 address>/64;
+    route <anycast IPv6 address>/128 via <ZeroTier IPv6 address>;
 }
 
 protocol direct {
