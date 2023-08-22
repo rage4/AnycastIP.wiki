@@ -24,9 +24,12 @@ rt 198412:666 - blackhole
 
 198412:1200 - Europe
 198412:1201 - Frankfurt, DE
+198412:1202 - Warsaw, PL
 198412:1203 - London, UK
+198412:1204 - Stockholm, SE
 198412:1205 - Paris, FR
 198412:1206 - Amsterdam, NL
+198412:1207 - Bissen, LU
 
 198412:1400 - Asia and Pacific
 198412:1405 - Singapore, SG
