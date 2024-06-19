@@ -149,7 +149,7 @@ Returns the JSON array of address objects
 
 **Create address**
 ```
-GET https://rage4.com/AnycastAPI/ListAddresses/?network=<int, required>&subnet=<int, required>
+GET https://rage4.com/AnycastAPI/CreateAddress/?network=<int, required>&subnet=<int, required>
 ```
 Returns the JSON representation of the newly created address object. For the `subnet` parameter value please refer to the [List subnets](https://github.com/rage4/AnycastIP/wiki/AnycastIP-API#subnets) method.
 ```
