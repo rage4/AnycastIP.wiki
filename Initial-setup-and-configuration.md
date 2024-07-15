@@ -26,7 +26,7 @@ bash ./connect2anycast.sh -u <Rage4 username> -p <Rage4 API key> -a <AnycastIP A
 
 5. Once connected, your server should be visible in the control panel
 
-> Note: if you want to join our network manually, use the following network address `6ab565387a056897`
+> Note: if you want to join our network manually, use the following network address `a80b1461811046f2`
 
 ## Establish BGP session and configure routing
 
